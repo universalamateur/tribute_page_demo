@@ -1,5 +1,9 @@
 # Project for FreeCodeCamp Curriculum
 
+![Project logo](./logo.png)
+
+[Lead repository on GitHub](https://github.com/universalamateur/tribute_page_demo)
+
 ## Responsive Web Design - Responsive Web Design Projects - Build a Tribute Page
 
 Will fulfill the "[Build a Tribute Page](https://www.freecodecamp.org/learn/responsive-web-design/responsive-web-design-projects/build-a-tribute-page)" Project for Responsive Web Design
